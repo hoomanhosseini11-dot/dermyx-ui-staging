@@ -1,0 +1,5 @@
+# Local scratch and unpacked panel cache (keep repo clean unless needed)
+.DS_Store
+Thumbs.db
+*.log
+node_modules/
